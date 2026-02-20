@@ -1,0 +1,11 @@
+{
+  "name": "dataverse-plugins-analyzer",
+  "description": "Analyzes Dataverse plugin assemblies (.dll) implementing IPlugin interface for best practices compliance",
+  "version": "1.0.0",
+  "author": {
+    "name": "Apurv Ghai"
+  },
+  "license": "MIT",
+  "keywords": ["dataverse", "dynamics365", "plugin", "iplugin", "analysis", "best-practices", "dotnet"],
+  "skills": ["skills/"]
+}
